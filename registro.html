@@ -6,11 +6,31 @@
 </head>
 <body>
     <form id="formRegistro">
+    <fieldset>
+        <legend>Datos Personales</legend>
+        <div>
         <label for="nombre">nombre:</label>
         <input type="text" id="nombre">
+        </div>
+        <div>
+        <label for="fechaNacimiento">fecha de nacimiento:</label>"
+        <input type="date" id="fechaNacimiento"> requerida
+        </div>
+        <div>
+            <label for="genero">género:</label>
+            <select id="genero">
+                <option value="">Seleccione</option>
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="otro">Otro</option>
+                <option value="Prefieronodecir">Prefiero no decir</option>
+            </select>
+        </div>
+        </fieldset>
+        
 
         <button type="submit">Registrarme</button>
-    </form>
+    </fieldset></form>
 
     <script src="validaciones.js"></script>
 </body>
